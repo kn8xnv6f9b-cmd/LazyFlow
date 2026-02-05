@@ -1,0 +1,11 @@
+# Global Preferences
+
+- [Set your language preference here, e.g., "Always respond in English"]
+- [Set your explanation style preference here, e.g., "I am a non-technical user. Explain all technical concepts in plain language."]
+
+# Workflow Projects
+
+Projects created with `/new-project` have their own project-level CLAUDE.md
+with the Three-Tool Workflow (BMAD + Task Master + Superpowers). Those rules
+load automatically when working in that project directory. Template source:
+`~/.claude/templates/workflow-claude.md`.

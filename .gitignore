@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Runtime data (never commit these)
+sessions/
+projects/
+tasks/
+cache/
+downloads/
+paste-cache/
+debug/
+todos/
+transcripts/
+shell-snapshots/
+session-env/
+file-history/
+statsig/
+telemetry/
+
+# Security-sensitive files
+*.json.bak
+security_warnings_state_*.json
+settings.local.json
+history.jsonl
+stats-cache.json
+
+# Node
+node_modules/
