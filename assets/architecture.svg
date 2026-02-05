@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <linearGradient id="bmadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
+    </linearGradient>
+    <linearGradient id="tmGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="spGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4"/>
+      <stop offset="100%" style="stop-color:#0891b2"/>
+    </linearGradient>
+    <linearGradient id="phaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="33%" style="stop-color:#8b5cf6"/>
+      <stop offset="66%" style="stop-color:#06b6d4"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+    <filter id="cardShadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="620" fill="url(#bgGrad)" rx="12"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.03" stroke="#94a3b8">
+    <line x1="0" y1="100" x2="1000" y2="100" stroke-width="0.5"/>
+    <line x1="0" y1="200" x2="1000" y2="200" stroke-width="0.5"/>
+    <line x1="0" y1="300" x2="1000" y2="300" stroke-width="0.5"/>
+    <line x1="0" y1="400" x2="1000" y2="400" stroke-width="0.5"/>
+    <line x1="0" y1="500" x2="1000" y2="500" stroke-width="0.5"/>
+    <line x1="200" y1="0" x2="200" y2="620" stroke-width="0.5"/>
+    <line x1="400" y1="0" x2="400" y2="620" stroke-width="0.5"/>
+    <line x1="600" y1="0" x2="600" y2="620" stroke-width="0.5"/>
+    <line x1="800" y1="0" x2="800" y2="620" stroke-width="0.5"/>
+  </g>
+
+  <!-- Title -->
+  <text x="500" y="42" font-family="'SF Pro Display', system-ui, sans-serif" font-size="20" fill="#f8fafc" text-anchor="middle" font-weight="600" letter-spacing="0.5">Three-Tool Architecture</text>
+  <text x="500" y="62" font-family="'SF Pro Text', system-ui, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">BMAD plans it, Task Master organizes it, Superpowers builds it</text>
+
+  <!-- ═══ USER BOX (top center) ═══ -->
+  <rect x="400" y="82" width="200" height="44" rx="22" fill="#1e293b" stroke="#475569" stroke-width="1" filter="url(#cardShadow)"/>
+  <circle cx="435" cy="104" r="12" fill="#334155"/>
+  <circle cx="435" cy="100" r="5" fill="#94a3b8"/>
+  <path d="M 425 110 Q 435 118 445 110" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="460" y="109" font-family="'SF Pro Text', system-ui, sans-serif" font-size="14" fill="#e2e8f0" font-weight="500">You (the user)</text>
+
+  <!-- Arrow from user down -->
+  <line x1="500" y1="126" x2="500" y2="148" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="495,146 500,154 505,146" fill="#475569"/>
+  <text x="515" y="143" font-family="'SF Mono', monospace" font-size="10" fill="#64748b">/new-project</text>
+
+  <!-- ═══ THREE TOOL CARDS ═══ -->
+
+  <!-- BMAD Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="160" width="280" height="230" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="40" y="160" width="280" height="48" rx="12" fill="url(#bmadGrad)"/>
+    <rect x="40" y="196" width="280" height="12" fill="url(#bmadGrad)"/>
+    <!-- Icon -->
+    <circle cx="72" cy="184" r="14" fill="rgba(255,255,255,0.15)"/>
+    <text x="72" y="189" font-size="14" text-anchor="middle" fill="#fff">&#x1f9e0;</text>
+    <!-- Title -->
+    <text x="96" y="180" font-family="'SF Pro Display', system-ui, sans-serif" font-size="16" fill="#fff" font-weight="700">BMAD</text>
+    <text x="96" y="197" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Brain — Product Manager + Architect</text>
+  </g>
+
+  <!-- BMAD items -->
+  <g font-family="'SF Pro Text', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">
+    <circle cx="66" cy="228" r="3" fill="#3b82f6" opacity="0.6"/>
+    <text x="78" y="232">Product Brief &amp; PRD</text>
+    <circle cx="66" cy="254" r="3" fill="#3b82f6" opacity="0.6"/>
+    <text x="78" y="258">Architecture Design</text>
+    <circle cx="66" cy="280" r="3" fill="#3b82f6" opacity="0.6"/>
+    <text x="78" y="284">UX Design</text>
+    <circle cx="66" cy="306" r="3" fill="#3b82f6" opacity="0.6"/>
+    <text x="78" y="310">Quality Gate Review</text>
+    <circle cx="66" cy="332" r="3" fill="#3b82f6" opacity="0.6"/>
+    <text x="78" y="336">67 Agent Commands</text>
+  </g>
+  <!-- Phase label -->
+  <rect x="55" y="360" width="80" height="20" rx="10" fill="#3b82f6" opacity="0.15"/>
+  <text x="95" y="374" font-family="'SF Mono', monospace" font-size="10" fill="#60a5fa" text-anchor="middle" font-weight="500">Phase 0-1</text>
+
+  <!-- Task Master Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="360" y="160" width="280" height="230" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <rect x="360" y="160" width="280" height="48" rx="12" fill="url(#tmGrad)"/>
+    <rect x="360" y="196" width="280" height="12" fill="url(#tmGrad)"/>
+    <circle cx="392" cy="184" r="14" fill="rgba(255,255,255,0.15)"/>
+    <text x="392" y="189" font-size="14" text-anchor="middle" fill="#fff">&#x1f4cb;</text>
+    <text x="416" y="180" font-family="'SF Pro Display', system-ui, sans-serif" font-size="16" fill="#fff" font-weight="700">Task Master</text>
+    <text x="416" y="197" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Manager — Project Manager</text>
+  </g>
+
+  <g font-family="'SF Pro Text', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">
+    <circle cx="386" cy="228" r="3" fill="#8b5cf6" opacity="0.6"/>
+    <text x="398" y="232">Task Breakdown</text>
+    <circle cx="386" cy="254" r="3" fill="#8b5cf6" opacity="0.6"/>
+    <text x="398" y="258">Complexity Analysis</text>
+    <circle cx="386" cy="280" r="3" fill="#8b5cf6" opacity="0.6"/>
+    <text x="398" y="284">Dependency Tracking</text>
+    <circle cx="386" cy="306" r="3" fill="#8b5cf6" opacity="0.6"/>
+    <text x="398" y="310">Sprint Planning</text>
+    <circle cx="386" cy="332" r="3" fill="#8b5cf6" opacity="0.6"/>
+    <text x="398" y="336">Progress Monitoring</text>
+  </g>
+  <rect x="375" y="360" width="80" height="20" rx="10" fill="#8b5cf6" opacity="0.15"/>
+  <text x="415" y="374" font-family="'SF Mono', monospace" font-size="10" fill="#a78bfa" text-anchor="middle" font-weight="500">Phase 2</text>
+
+  <!-- Superpowers Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="680" y="160" width="280" height="230" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <rect x="680" y="160" width="280" height="48" rx="12" fill="url(#spGrad)"/>
+    <rect x="680" y="196" width="280" height="12" fill="url(#spGrad)"/>
+    <circle cx="712" cy="184" r="14" fill="rgba(255,255,255,0.15)"/>
+    <text x="712" y="190" font-size="15" text-anchor="middle" fill="#fff">&#x26A1;</text>
+    <text x="736" y="180" font-family="'SF Pro Display', system-ui, sans-serif" font-size="16" fill="#fff" font-weight="700">Superpowers</text>
+    <text x="736" y="197" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Discipline — Development Team</text>
+  </g>
+
+  <g font-family="'SF Pro Text', system-ui, sans-serif" font-size="12.5" fill="#cbd5e1">
+    <circle cx="706" cy="228" r="3" fill="#06b6d4" opacity="0.6"/>
+    <text x="718" y="232">TDD (Red-Green-Refactor)</text>
+    <circle cx="706" cy="254" r="3" fill="#06b6d4" opacity="0.6"/>
+    <text x="718" y="258">8-Layer Verification</text>
+    <circle cx="706" cy="280" r="3" fill="#06b6d4" opacity="0.6"/>
+    <text x="718" y="284">Multi-Agent Code Review</text>
+    <circle cx="706" cy="306" r="3" fill="#06b6d4" opacity="0.6"/>
+    <text x="718" y="310">Security Red Team</text>
+    <circle cx="706" cy="332" r="3" fill="#06b6d4" opacity="0.6"/>
+    <text x="718" y="336">Git Ops &amp; Deployment</text>
+  </g>
+  <rect x="695" y="360" width="80" height="20" rx="10" fill="#06b6d4" opacity="0.15"/>
+  <text x="735" y="374" font-family="'SF Mono', monospace" font-size="10" fill="#22d3ee" text-anchor="middle" font-weight="500">Phase 3-5</text>
+
+  <!-- ═══ ARROWS between cards ═══ -->
+  <!-- BMAD → Task Master -->
+  <line x1="320" y1="275" x2="360" y2="275" stroke="#475569" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <polygon points="356,271 364,275 356,279" fill="#475569"/>
+  <text x="340" y="268" font-family="'SF Mono', monospace" font-size="9" fill="#64748b" text-anchor="middle">PRD</text>
+
+  <!-- Task Master → Superpowers -->
+  <line x1="640" y1="275" x2="680" y2="275" stroke="#475569" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <polygon points="676,271 684,275 676,279" fill="#475569"/>
+  <text x="660" y="268" font-family="'SF Mono', monospace" font-size="9" fill="#64748b" text-anchor="middle">Tasks</text>
+
+  <!-- ═══ PHASE TIMELINE (bottom) ═══ -->
+  <rect x="40" y="420" width="920" height="180" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="500" y="448" font-family="'SF Pro Display', system-ui, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle" font-weight="600" letter-spacing="1">PROJECT LIFECYCLE</text>
+
+  <!-- Phase circles and connections -->
+  <!-- Phase line -->
+  <line x1="100" y1="500" x2="900" y2="500" stroke="#334155" stroke-width="2"/>
+  <rect x="100" y="499" width="800" height="2" fill="url(#phaseGrad)" opacity="0.5"/>
+
+  <!-- Phase 0 -->
+  <circle cx="100" cy="500" r="18" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="100" y="505" font-family="'SF Mono', monospace" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="700">0</text>
+  <text x="100" y="535" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Init</text>
+  <text x="100" y="550" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Git, CI/CD</text>
+  <text x="100" y="562" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">MCP setup</text>
+
+  <!-- Phase 1 -->
+  <circle cx="260" cy="500" r="18" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="260" y="505" font-family="'SF Mono', monospace" font-size="12" fill="#3b82f6" text-anchor="middle" font-weight="700">1</text>
+  <text x="260" y="535" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Plan</text>
+  <text x="260" y="550" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">PRD, Arch</text>
+  <text x="260" y="562" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">UX Design</text>
+
+  <!-- Phase 2 -->
+  <circle cx="420" cy="500" r="18" fill="#1e293b" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="420" y="505" font-family="'SF Mono', monospace" font-size="12" fill="#8b5cf6" text-anchor="middle" font-weight="700">2</text>
+  <text x="420" y="535" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Decompose</text>
+  <text x="420" y="550" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Tasks, Deps</text>
+  <text x="420" y="562" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Sprint Plan</text>
+
+  <!-- Phase 3 (larger, main phase) -->
+  <circle cx="580" cy="500" r="22" fill="#1e293b" stroke="#06b6d4" stroke-width="2.5"/>
+  <text x="580" y="505" font-family="'SF Mono', monospace" font-size="14" fill="#06b6d4" text-anchor="middle" font-weight="700">3</text>
+  <text x="580" y="535" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="600">Implement</text>
+  <text x="580" y="550" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">STEP 0-9 loop</text>
+  <text x="580" y="562" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Sprint Review</text>
+
+  <!-- Sprint loop arrow -->
+  <path d="M 600 488 A 30 30 0 1 1 600 512" fill="none" stroke="#06b6d4" stroke-width="1.5" opacity="0.5"/>
+  <polygon points="598,512 604,514 602,508" fill="#06b6d4" opacity="0.5"/>
+
+  <!-- Phase 4 -->
+  <circle cx="740" cy="500" r="18" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+  <text x="740" y="505" font-family="'SF Mono', monospace" font-size="12" fill="#10b981" text-anchor="middle" font-weight="700">4</text>
+  <text x="740" y="535" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Launch</text>
+  <text x="740" y="550" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Deploy</text>
+  <text x="740" y="562" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Smoke Test</text>
+
+  <!-- Phase 5 -->
+  <circle cx="900" cy="500" r="18" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="900" y="505" font-family="'SF Mono', monospace" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="700">5</text>
+  <text x="900" y="535" font-family="'SF Pro Text', system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Evolve</text>
+  <text x="900" y="550" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">New features</text>
+  <text x="900" y="562" font-family="'SF Pro Text', system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Bug fixes</text>
+
+  <!-- Phase 5 → Phase 3 loop -->
+  <path d="M 900 480 C 900 450 580 450 580 478" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.4"/>
+  <polygon points="576,478 580,486 584,478" fill="#f59e0b" opacity="0.4"/>
+  <text x="740" y="462" font-family="'SF Mono', monospace" font-size="9" fill="#f59e0b" opacity="0.5" text-anchor="middle">re-enter</text>
+
+  <!-- Gate indicators -->
+  <g font-family="'SF Mono', monospace" font-size="8" fill="#475569">
+    <text x="180" y="496" text-anchor="middle">GATE</text>
+    <line x1="180" y1="498" x2="180" y2="508" stroke="#475569" stroke-width="1"/>
+    <text x="340" y="496" text-anchor="middle">GATE</text>
+    <line x1="340" y1="498" x2="340" y2="508" stroke="#475569" stroke-width="1"/>
+    <text x="500" y="496" text-anchor="middle">GATE</text>
+    <line x1="500" y1="498" x2="500" y2="508" stroke="#475569" stroke-width="1"/>
+    <text x="660" y="496" text-anchor="middle">GATE</text>
+    <line x1="660" y1="498" x2="660" y2="508" stroke="#475569" stroke-width="1"/>
+    <text x="820" y="496" text-anchor="middle">GATE</text>
+    <line x1="820" y1="498" x2="820" y2="508" stroke="#475569" stroke-width="1"/>
+  </g>
+
+  <!-- 99 routing rules note -->
+  <rect x="370" y="393" width="260" height="22" rx="11" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="500" y="408" font-family="'SF Mono', monospace" font-size="10" fill="#64748b" text-anchor="middle">99 conflict routing rules between tools</text>
+</svg>

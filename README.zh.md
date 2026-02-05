@@ -1,6 +1,14 @@
-# LazyFlow
+<p align="center">
+  <img src="assets/banner.svg" alt="LazyFlow — Claude Code 自动化开发工作流" width="100%">
+</p>
 
-**English** | [中文](README.zh.md)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
+  <img src="https://img.shields.io/badge/Claude_Code-Compatible-8b5cf6" alt="Claude Code Compatible">
+  <img src="https://img.shields.io/badge/plugins-14_required-06b6d4" alt="14 Required Plugins">
+</p>
+
+<p align="center"><a href="README.md">English</a> | <strong>中文</strong></p>
 
 一键安装的自动化软件开发工作流，专为 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) 设计。
 
@@ -101,25 +109,9 @@ claude mcp add github -- npx -y @anthropic/claude-code-github-mcp
 
 ## 架构
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                          你的项目                                     │
-│                                                                     │
-│  ┌───────────┐    ┌──────────────┐    ┌────────────────┐           │
-│  │   BMAD    │    │  Task Master  │    │  Superpowers   │           │
-│  │  (大脑)   │    │   (管理者)    │    │   (纪律)       │           │
-│  ├───────────┤    ├──────────────┤    ├────────────────┤           │
-│  │ 产品策划  │    │ 任务分解     │    │ TDD 开发       │           │
-│  │ PRD 生成  │    │ 依赖追踪     │    │ 代码审查       │           │
-│  │ 架构设计  │    │ 进度监控     │    │ 验证管道       │           │
-│  │ UX 设计   │    │ Sprint 规划  │    │ Git 操作       │           │
-│  └─────┬─────┘    └──────┬───────┘    └───────┬────────┘           │
-│        │                 │                     │                    │
-│        │    Phase 1      │    Phase 2-3        │    Phase 3-4      │
-│        └────────────────►┴────────────────────►┘                   │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="assets/architecture.svg" alt="LazyFlow 三工具架构" width="100%">
+</p>
 
 **职责划分**：BMAD 负责"做什么"（Phase 1），Task Master 负责"做多少"（Phase 2），Superpowers 负责"怎么做好"（Phase 3-4）。三者之间有 99 条冲突路由规则防止越权。
 

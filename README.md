@@ -1,6 +1,14 @@
-# LazyFlow
+<p align="center">
+  <img src="assets/banner.svg" alt="LazyFlow — Automated Development Workflow for Claude Code" width="100%">
+</p>
 
-**English** | [中文](README.zh.md)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
+  <img src="https://img.shields.io/badge/Claude_Code-Compatible-8b5cf6" alt="Claude Code Compatible">
+  <img src="https://img.shields.io/badge/plugins-14_required-06b6d4" alt="14 Required Plugins">
+</p>
+
+<p align="center"><strong>English</strong> | <a href="README.zh.md">中文</a></p>
 
 One-command automated software development workflow for [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview).
 
@@ -101,26 +109,9 @@ claude mcp add github -- npx -y @anthropic/claude-code-github-mcp
 
 ## Architecture
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                         Your Project                                │
-│                                                                     │
-│  ┌───────────┐    ┌──────────────┐    ┌────────────────┐           │
-│  │   BMAD    │    │  Task Master  │    │  Superpowers   │           │
-│  │  (Brain)  │    │  (Manager)    │    │  (Discipline)  │           │
-│  ├───────────┤    ├──────────────┤    ├────────────────┤           │
-│  │ Product   │    │ Task         │    │ TDD            │           │
-│  │ Planning  │    │ Breakdown    │    │ Development    │           │
-│  │ PRD       │    │ Dependency   │    │ Code Review    │           │
-│  │ Architect │    │ Tracking     │    │ Verification   │           │
-│  │ UX Design │    │ Sprint Plan  │    │ Git Ops        │           │
-│  └─────┬─────┘    └──────┬───────┘    └───────┬────────┘           │
-│        │                 │                     │                    │
-│        │    Phase 1      │    Phase 2-3        │    Phase 3-4      │
-│        └────────────────►┴────────────────────►┘                   │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="assets/architecture.svg" alt="LazyFlow Three-Tool Architecture" width="100%">
+</p>
 
 ## How It Works
 

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0.3"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Decorative glow circles -->
+  <circle cx="200" cy="150" r="180" fill="#6366f1" opacity="0.06" filter="url(#blur)"/>
+  <circle cx="1000" cy="150" r="180" fill="#8b5cf6" opacity="0.06" filter="url(#blur)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.04" stroke="#94a3b8">
+    <line x1="0" y1="60" x2="1200" y2="60" stroke-width="0.5"/>
+    <line x1="0" y1="120" x2="1200" y2="120" stroke-width="0.5"/>
+    <line x1="0" y1="180" x2="1200" y2="180" stroke-width="0.5"/>
+    <line x1="0" y1="240" x2="1200" y2="240" stroke-width="0.5"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke-width="0.5"/>
+    <line x1="400" y1="0" x2="400" y2="300" stroke-width="0.5"/>
+    <line x1="600" y1="0" x2="600" y2="300" stroke-width="0.5"/>
+    <line x1="800" y1="0" x2="800" y2="300" stroke-width="0.5"/>
+    <line x1="1000" y1="0" x2="1000" y2="300" stroke-width="0.5"/>
+  </g>
+
+  <!-- Flow arrows decoration (left side) -->
+  <g opacity="0.12">
+    <path d="M 60 130 L 120 130 L 110 125 M 120 130 L 110 135" stroke="#6366f1" stroke-width="1.5" fill="none"/>
+    <path d="M 60 150 L 140 150 L 130 145 M 140 150 L 130 155" stroke="#8b5cf6" stroke-width="1.5" fill="none"/>
+    <path d="M 60 170 L 120 170 L 110 165 M 120 170 L 110 175" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Flow arrows decoration (right side) -->
+  <g opacity="0.12">
+    <path d="M 1080 130 L 1140 130 L 1130 125 M 1140 130 L 1130 135" stroke="#6366f1" stroke-width="1.5" fill="none"/>
+    <path d="M 1060 150 L 1140 150 L 1130 145 M 1140 150 L 1130 155" stroke="#8b5cf6" stroke-width="1.5" fill="none"/>
+    <path d="M 1080 170 L 1140 170 L 1130 165 M 1140 170 L 1130 175" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Logo icon: stylized "LF" circuit -->
+  <g transform="translate(420, 85)">
+    <!-- Circuit board trace pattern -->
+    <rect x="0" y="15" width="50" height="50" rx="8" fill="none" stroke="url(#accent)" stroke-width="2.5"/>
+    <circle cx="0" cy="40" r="3" fill="#6366f1"/>
+    <circle cx="50" cy="40" r="3" fill="#a78bfa"/>
+    <circle cx="25" cy="15" r="3" fill="#8b5cf6"/>
+    <circle cx="25" cy="65" r="3" fill="#8b5cf6"/>
+    <line x1="-12" y1="40" x2="0" y2="40" stroke="#6366f1" stroke-width="1.5"/>
+    <line x1="50" y1="40" x2="62" y2="40" stroke="#a78bfa" stroke-width="1.5"/>
+    <line x1="25" y1="3" x2="25" y2="15" stroke="#8b5cf6" stroke-width="1.5"/>
+    <line x1="25" y1="65" x2="25" y2="77" stroke="#8b5cf6" stroke-width="1.5"/>
+    <!-- Inner play/flow triangle -->
+    <polygon points="18,28 18,52 38,40" fill="url(#accent)" opacity="0.8"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="490" y="135" font-family="'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="56" font-weight="700" fill="#f8fafc" letter-spacing="-1">LazyFlow</text>
+
+  <!-- Tagline -->
+  <text x="420" y="178" font-family="'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" fill="#94a3b8" letter-spacing="0.5">Automated Development Workflow for Claude Code</text>
+
+  <!-- Accent line -->
+  <rect x="420" y="195" width="360" height="2" rx="1" fill="url(#accent)" opacity="0.5"/>
+
+  <!-- Three tool badges -->
+  <g transform="translate(420, 215)">
+    <!-- BMAD -->
+    <rect x="0" y="0" width="90" height="28" rx="14" fill="#6366f1" opacity="0.15"/>
+    <rect x="0" y="0" width="90" height="28" rx="14" fill="none" stroke="#6366f1" stroke-width="1" opacity="0.4"/>
+    <text x="45" y="18" font-family="'SF Mono', 'Fira Code', monospace" font-size="12" fill="#a5b4fc" text-anchor="middle" font-weight="500">BMAD</text>
+
+    <!-- Task Master -->
+    <rect x="105" y="0" width="120" height="28" rx="14" fill="#8b5cf6" opacity="0.15"/>
+    <rect x="105" y="0" width="120" height="28" rx="14" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.4"/>
+    <text x="165" y="18" font-family="'SF Mono', 'Fira Code', monospace" font-size="12" fill="#c4b5fd" text-anchor="middle" font-weight="500">Task Master</text>
+
+    <!-- Superpowers -->
+    <rect x="240" y="0" width="120" height="28" rx="14" fill="#a78bfa" opacity="0.15"/>
+    <rect x="240" y="0" width="120" height="28" rx="14" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.4"/>
+    <text x="300" y="18" font-family="'SF Mono', 'Fira Code', monospace" font-size="12" fill="#ddd6fe" text-anchor="middle" font-weight="500">Superpowers</text>
+  </g>
+
+  <!-- Bottom accent line -->
+  <rect x="0" y="297" width="1200" height="3" fill="url(#accent)"/>
+</svg>
