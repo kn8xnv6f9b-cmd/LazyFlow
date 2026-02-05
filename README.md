@@ -1,5 +1,7 @@
 # LazyFlow
 
+**English** | [中文](README.zh.md)
+
 One-command automated software development workflow for [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview).
 
 From idea to deployed product — fully automated with TDD, code review, security testing, and sprint management.
@@ -226,83 +228,3 @@ Contributions are welcome! Please:
 
 MIT — see [LICENSE](LICENSE)
 
----
-
-<details>
-<summary>🇨🇳 中文说明</summary>
-
-## LazyFlow 是什么？
-
-LazyFlow 是一个一键安装的自动化软件开发工作流系统，专为 [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) 设计。
-
-它将 Claude Code 变成一个完整的开发团队，通过协调三个互补的工具系统：
-
-| 工具 | 角色 | 职责 |
-|------|------|------|
-| **BMAD** | 产品经理 + 架构师 | 把你的想法变成详细方案（PRD、架构设计、UX 设计） |
-| **Task Master** | 项目经理 | 将方案拆分为可执行的任务，包含依赖关系和 Sprint 规划 |
-| **Superpowers** | 开发团队 | TDD 开发、代码审查、验证管道、部署 |
-
-你提供想法，LazyFlow 负责其余的一切。
-
-## 快速开始
-
-```bash
-# 方式一：一键安装
-curl -fsSL https://raw.githubusercontent.com/kn8xnv6f9b-cmd/LazyFlow/main/install.sh | bash
-
-# 方式二：克隆后安装
-git clone https://github.com/kn8xnv6f9b-cmd/LazyFlow.git
-cd LazyFlow
-bash install.sh
-```
-
-安装完成后，在 Claude Code 中运行：
-
-```
-/new-project
-```
-
-## 前置要求
-
-- **Claude Code CLI** — [安装指南](https://docs.anthropic.com/en/docs/claude-code/overview)
-- **Node.js 20+** — [下载](https://nodejs.org/)
-- **Git** — [下载](https://git-scm.com/)
-
-### 必需插件
-
-在 Claude Code 中启用以下插件（参见 `settings.json.example` 获取完整列表）：
-
-`superpowers`, `everything-claude-code`, `commit-commands`, `pr-review-toolkit`, `github`, `context7`, `hookify`, `ralph-loop`, `design-engineer`, `document-skills`, `code-review`, `feature-dev`, `claude-md-management`, `security-guidance`
-
-### 必需 MCP 服务器
-
-```bash
-claude mcp add task-master-ai -- npx -y task-master-ai
-claude mcp add github -- npx -y @anthropic/claude-code-github-mcp
-```
-
-## 自动化等级
-
-| 等级 | 名称 | 说明 |
-|------|------|------|
-| **1** | 全程掌控 | 每步确认，最安全 |
-| **2** | Sprint 托管 | Sprint 内自动，Sprint 边界暂停（推荐） |
-| **3** | 全托管 | 跨 Sprint 自动，仅错误时停止 |
-| **4** | 维护模式 | Phase 5 专用，精简 Sprint Review |
-
-## 诊断
-
-随时运行依赖检查器：
-
-```bash
-bash ~/.claude/scripts/doctor.sh
-```
-
-## 卸载
-
-```bash
-bash /path/to/LazyFlow/uninstall.sh
-```
-
-</details>
